@@ -1,0 +1,53 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "fixtures/site/index.html"
+        ],
+        "createdAt": "2026-12-06T00:32:11.971Z",
+        "reason": "Claude: fixtures/site is the intentionally defective test site that SiteLens audits; its defects are asserted by tests/engine.test.ts"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "fixtures/site/overflow.html"
+        ],
+        "createdAt": "2026-12-06T00:32:11.987Z",
+        "reason": "Claude: fixtures/site is the intentionally defective test site that SiteLens audits; its defects are asserted by tests/engine.test.ts"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "fixtures/site/about.html"
+        ],
+        "createdAt": "2026-12-06T00:32:12.003Z",
+        "reason": "Claude: fixtures/site is the intentionally defective test site that SiteLens audits; its defects are asserted by tests/engine.test.ts"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "fixtures/site/index.html"
+        ],
+        "createdAt": "2026-12-06T00:32:12.020Z",
+        "reason": "Claude: fixtures/site is the intentionally defective test site that SiteLens audits; its defects are asserted by tests/engine.test.ts (planted color-contrast failure)"
+      },
+      {
+        "rule": "skipped-heading",
+        "value": "*",
+        "files": [
+          "fixtures/site/index.html"
+        ],
+        "createdAt": "2026-12-06T00:32:12.035Z",
+        "reason": "Claude: fixtures/site is the intentionally defective test site that SiteLens audits; its defects are asserted by tests/engine.test.ts (planted h1→h3 skip)"
+      }
+    ]
+  }
+}
